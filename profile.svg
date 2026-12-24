@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="456" viewBox="0 0 840 456" role="img" aria-labelledby="title summary">
-  <title id="title">Doğaner Kartum · @doganerkartum</title>
+  <title id="title">Doganer Kartum · @doganerkartum</title>
   <desc id="summary">Developer profile and selected projects: Miru and Wabi.</desc>
   <defs>
     <linearGradient id="pixels" gradientUnits="userSpaceOnUse" x1="0" x2="22" y1="0" y2="117">
@@ -46,7 +46,7 @@
   <use href="#spark" x="260" y="215" fill="#c4aaff"/>
   <use href="#spark" transform="translate(271 198) scale(.5)" fill="#79efc6"/>
   <text x="312" y="83" class="bold"><tspan class="mint">❯ </tspan>whoami</text>
-  <text x="310" y="127" style="font-family:'Segoe UI',Arial,sans-serif;font-size:34px;font-weight:bold;fill:#f4f7ff">Doğaner Kartum</text>
+  <text x="310" y="127" style="font-family:'Segoe UI',Arial,sans-serif;font-size:34px;font-weight:bold;fill:#f4f7ff">Doganer Kartum</text>
   <g class="bold">
     <text x="312" y="166" class="mint">languages</text>
     <text x="312" y="198" class="mint">tools</text>
@@ -62,6 +62,6 @@
   <text x="72" y="402" class="bold lilac">Wabi</text>
   <text x="151" y="356">Track movies, TV shows and anime episode by episode.</text>
   <text x="151" y="402">Share artwork drafts and collect feedback.</text>
-  <text x="805" y="356" text-anchor="end" class="muted small">private</text>
+  <text x="805" y="356" text-anchor="end" class="mint small">public</text>
   <text x="805" y="402" text-anchor="end" class="mint small">public</text>
 </svg>
