@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="456" viewBox="0 0 840 456" role="img" aria-labelledby="title summary">
+  <title id="title">Doğaner Kartum · @doganerkartum</title>
+  <desc id="summary">Developer profile and selected projects: Miru and Wabi.</desc>
+  <defs>
+    <linearGradient id="pixels" gradientUnits="userSpaceOnUse" x1="0" x2="22" y1="0" y2="117">
+      <stop stop-color="#83fbd2"/><stop offset=".48" stop-color="#62c6ff"/><stop offset="1" stop-color="#b39aff"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#405da2" stop-opacity=".24"/><stop offset="1" stop-color="#405da2" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="13" height="13" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#43516d" opacity=".48"/>
+    </pattern>
+    <path id="spark" d="M0-10 2-2 10 0 2 2 0 10-2 2-10 0-2-2Z"/>
+    <style>
+      text { font-family: 'Consolas', 'Liberation Mono', monospace; font-size: 17px; fill: #dce5f4; }
+      .muted { fill: #9eafc7; }
+      .mint { fill: #79efc6; }
+      .lilac { fill: #c4aaff; }
+      .bold { font-weight: bold; }
+      .small { font-size: 15px; }
+    </style>
+  </defs>
+  <rect x=".5" y=".5" width="839" height="455" rx="14" fill="#0c111b" stroke="#313d50"/>
+  <path fill="#171f2d" d="M1 43V14Q1 1 14 1H826Q839 1 839 14V43Z"/>
+  <path d="M1 43H839M30 268H810" stroke="#2b3649"/>
+  <circle cx="24" cy="22" r="5.5" fill="#fa8494"/>
+  <circle cx="43" cy="22" r="5.5" fill="#ffce76"/>
+  <circle cx="62" cy="22" r="5.5" fill="#79efc6"/>
+  <text x="420" y="27" text-anchor="middle" class="muted small">doganerkartum@github : ~</text>
+  <path d="m786 17 6 5-6 5m10 0h12" fill="none" stroke="#95a9c5" stroke-width="2"/>
+  <ellipse cx="157" cy="155" rx="157" ry="111" fill="url(#halo)"/>
+  <rect x="30" y="71" width="255" height="165" fill="url(#grid)"/>
+  <g transform="translate(55 95)" fill="url(#pixels)">
+    <path d="M9 0h12v12h-12zM22 0h12v12h-12zM35 0h12v12h-12zM48 0h12v12h-12zM61 0h12v12h-12zM113 0h12v12h-12zM126 0h12v12h-12zM178 0h12v12h-12zM191 0h12v12h-12z"/>
+    <path d="M8 13h12v12h-12zM21 13h12v12h-12zM34 13h12v12h-12zM47 13h12v12h-12zM60 13h12v12h-12zM73 13h12v12h-12zM112 13h12v12h-12zM125 13h12v12h-12zM164 13h12v12h-12zM177 13h12v12h-12z"/>
+    <path d="M7 26h12v12h-12zM20 26h12v12h-12zM59 26h12v12h-12zM72 26h12v12h-12zM85 26h12v12h-12zM111 26h12v12h-12zM124 26h12v12h-12zM150 26h12v12h-12zM163 26h12v12h-12z"/>
+    <path d="M6 39h12v12h-12zM19 39h12v12h-12zM71 39h12v12h-12zM84 39h12v12h-12zM110 39h12v12h-12zM123 39h12v12h-12zM136 39h12v12h-12zM149 39h12v12h-12z"/>
+    <path d="M5 52h12v12h-12zM18 52h12v12h-12zM70 52h12v12h-12zM83 52h12v12h-12zM109 52h12v12h-12zM122 52h12v12h-12zM135 52h12v12h-12z"/>
+    <path d="M4 65h12v12h-12zM17 65h12v12h-12zM69 65h12v12h-12zM82 65h12v12h-12zM108 65h12v12h-12zM121 65h12v12h-12zM134 65h12v12h-12zM147 65h12v12h-12z"/>
+    <path d="M3 78h12v12h-12zM16 78h12v12h-12zM55 78h12v12h-12zM68 78h12v12h-12zM81 78h12v12h-12zM107 78h12v12h-12zM120 78h12v12h-12zM146 78h12v12h-12zM159 78h12v12h-12z"/>
+    <path d="M2 91h12v12h-12zM15 91h12v12h-12zM28 91h12v12h-12zM41 91h12v12h-12zM54 91h12v12h-12zM67 91h12v12h-12zM106 91h12v12h-12zM119 91h12v12h-12zM158 91h12v12h-12zM171 91h12v12h-12z"/>
+    <path d="M1 104h12v12h-12zM14 104h12v12h-12zM27 104h12v12h-12zM40 104h12v12h-12zM53 104h12v12h-12zM105 104h12v12h-12zM118 104h12v12h-12zM170 104h12v12h-12zM183 104h12v12h-12z"/>
+  </g>
+  <use href="#spark" x="48" y="86" fill="#79efc6"/>
+  <use href="#spark" x="260" y="215" fill="#c4aaff"/>
+  <use href="#spark" transform="translate(271 198) scale(.5)" fill="#79efc6"/>
+  <text x="312" y="83" class="bold"><tspan class="mint">❯ </tspan>whoami</text>
+  <text x="310" y="127" style="font-family:'Segoe UI',Arial,sans-serif;font-size:34px;font-weight:bold;fill:#f4f7ff">Doğaner Kartum</text>
+  <g class="bold">
+    <text x="312" y="166" class="mint">languages</text>
+    <text x="312" y="198" class="mint">tools</text>
+    <text x="312" y="230" class="mint">interests</text>
+  </g>
+  <text x="430" y="166">Python, JavaScript, HTML, CSS</text>
+  <text x="430" y="198">React, Flask, SQLite, Git</text>
+  <text x="430" y="230">Web apps, games, machine learning</text>
+  <text x="31" y="309" class="bold"><tspan class="mint">❯ </tspan>ls ~/projects</text>
+  <rect x="185" y="295" width="9" height="17" rx="1" fill="#79efc6"/>
+  <path d="M39 332V396H58M39 350H58" fill="none" stroke="#50647e" stroke-width="1.5"/>
+  <text x="72" y="356" class="bold lilac">Miru</text>
+  <text x="72" y="402" class="bold lilac">Wabi</text>
+  <text x="151" y="356">Track movies, TV shows and anime episode by episode.</text>
+  <text x="151" y="402">Share artwork drafts and collect feedback.</text>
+  <text x="805" y="356" text-anchor="end" class="muted small">private</text>
+  <text x="805" y="402" text-anchor="end" class="mint small">public</text>
+</svg>
